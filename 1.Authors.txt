@@ -1,0 +1,5 @@
+                                Creators of Languages:
+                                ----------------------
+
+JavaScript: Brendan Eich
+TypeScript: Anders Hejlsberg
